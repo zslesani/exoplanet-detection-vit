@@ -1,0 +1,26 @@
+# Ignore datasets and outputs
+
+datasets/
+results/
+output/
+
+# Ignore notebooks outputs and local runs
+
+*.ipynb_checkpoints
+*.log
+
+# Ignore Python cache and virtual environments
+
+**pycache**/
+*.pyc
+*.pyo
+venv/
+.env/
+*.egg-info/
+*.DS_Store
+
+# Ignore IDE or system files
+
+.vscode/
+.idea/
+Thumbs.db
